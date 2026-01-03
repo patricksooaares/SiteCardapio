@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3f4f6;
+    color: #111;;
+}
+
+.header {
+    background-color: #ff8c00;
+    color:#fff;
+    padding: 24px 16px;
+    text-align: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.header p {
+    margin-top: 8px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.cardapio {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.categoria {
+    margin-top: 32px;
+}
+
+.categoria h2 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 4px;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    padding: 14px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    box-shadow: 0 5px 5px 0 rgba(0, 0, 0, 0.05);
+    cursor: pointer;
+}
+
+.item:hover {
+    transform: scale(1.01);
+    transition: 0.2s;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 10px rgba(0,0,0,0.08);
+}
+
+.item.selecionado {
+    border: 2px solid #16a34a;
+    background-color: #f0fdf4;
+}
+
+
+.info h3 {
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.info p {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.preco {
+    font-weight: bold;
+    color: #16a34a;
+    white-space: nowrap;
+}
+
+.resumo {
+    background: #fff;
+    padding: 16px;
+    border-radius: 10px;
+    margin: 24px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 16px;
+}
+
+.resumo strong {
+    color: #16a34a;
+    font-size: 18px;
+}
+
+.lista-pedido {
+    background: #fff;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.lista-pedido .item.pedido {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 14px;
+}
+
+.lista-pedido .item-pedido:last-child {
+    border-bottom: none;
+}
+
+.lista-pedido .remover {
+    color: #dc2626;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-limpar{
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    background-color: #ef4444;
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    margin-bottom: 12px;
+    cursor: pointer;
+}
+
+.dados-cliente {
+    margin-top: 32px;
+}
+
+.dados-cliente h2 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 4px;
+}
+
+.dados-cliente input,
+.dados-cliente select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    font-size: 14px;
+}
+
+.btn-whatsapp {
+    display: block;
+    width: 100%;
+    text-align: center;
+    background-color: #25D366;
+    color: #fff;
+    font-weight: bold;
+    padding: 14px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin: 20px 0;
+    transition: background-color 0.3s;
+}
+
+.btn-whatsapp:hover {
+    background-color: #1ebe5d;
+}
+
+.btn-whatsapp.disabled {
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+.footer {
+    text-align: center;
+    font-size: 13px;
+    color: #6b7280;
+    padding: 24px 16px;
+}

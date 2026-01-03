@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menux • Cardápio Digital</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1 class="logo">Menux</h1>
+        <p>Seu cardápio digital simples e rápido</p>
+    </header>
+
+    <!-- Cárdapio -->
+    <main class="cardapio">
+
+        <section class="categoria" data-categoria="hamburgueres">
+            <h2>Hambúrgueres 🍔</h2>
+
+            <div class="item" data-nome="Basic Burguer" data-preco="20.00">
+                <div class="info">
+                    <h3>Basic Burguer</h3>
+                    <p>Hambúrguer 120g, queijo cheddar, alface, tomate e maionese especial.</p>
+                </div>
+                <span class="preco">R$ 20,00</span>
+            </div>
+
+            <div class="item" data-nome="Burguer" data-preco="25.00">
+                <div class="info">
+                    <h3>Burguer</h3>
+                    <p>Hambúrguer 130g, queijo prato, alface e maionese especial.</p>
+                </div>
+                <span class="preco">R$ 25,00</span>
+            </div>
+        </section>
+
+        <section class="categoria" data-categoria="bebidas">
+            <h2>Bebidas 🥤</h2>
+
+            <div class="item" data-nome="Refrigerante Lata" data-preco="7.00">
+                <div class="info">
+                    <h3>Refrigerante Lata</h3>
+                    <p>Refrigerante em lata 350ml.</p>
+                </div>
+                <span class="preco">R$ 7,00</span>
+            </div>
+
+            <div class="item" data-nome="Suco Natural" data-preco="10.00">
+                <div class="info">
+                    <h3>Suco Natural</h3>
+                    <p>Suco natural de frutas da estação 300ml.</p>
+                </div>
+                <span class="preco">R$ 10,00</span>
+            </div>
+        </section>
+
+        <div class="resumo">
+            <p>Total do pedido</p>
+            <strong id=totalPedido>R$ 0,00</strong>
+        </div>
+
+        <div class="lista-pedido" id="listaPedido">
+            <p class="vazio">Nenhum item selecionado</p>
+        </div>
+
+        <section class="dados-cliente">
+            <h2>Seus Dados</h2>
+
+            <input type="text" id="nomeCliente" placeholder="Seu nome">
+            <input type="text" id="enderecoCliente" placeholder="Seu endereço">
+
+            <select id="formaPagamento">
+                <option value="">Forma de pagamento</option>
+                <option value="Dinheiro">Dinheiro</option>
+                <option value="Cartão de Crédito">Cartão de Crédito</option>
+                <option value="Cartão de Débito">Cartão de Débito</option>
+                <option value="Pix">Pix</option>
+            </select>
+        </section>
+
+        <a href="#" class="btn-whatsapp" id="btnPedido">
+            Fazer Pedido via WhatsApp
+        </a>
+
+        <button id="btnLimpar" class="btn-limpar">Limpar Pedido</button>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 Menux. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
