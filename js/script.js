@@ -9,28 +9,7 @@ const totalEl = document.getElementById("totalPedido");
 const listaPedido = document.getElementById("listaPedido");
 const btnLimpar = document.getElementById("btnLimpar");
 
-<<<<<<< HEAD
 // Seleciona todos os itens do cardápio
-=======
-btnPedido.addEventListener("click", (event) => {
-    event.preventDefault();
-
-    const mensagem = gerarMensagemWhatsApp();
-
-    if (!mensagem) {
-        alert("Selecione pelo menos um item para fazer o pedido.");
-        return;
-    }
-
-    const telefone = "5535999999999";
-    const link = `https://wa.me/${telefone}?text=${encodeURIComponent(mensagem)}`;
-
-    window.open(link, "_blank");
-});
-
-
-// Seleciona todos os itens do cardápio em uma variável
->>>>>>> 4e8656b72b46ec5c8fcdff84d7ba544343ec9e58
 const itens = document.querySelectorAll(".item");
 
 let pedido = [];
@@ -115,7 +94,7 @@ btnPedido.addEventListener("click", (event) => {
     const mensagem = gerarMensagemWhatsApp();
     if (!mensagem) return;
 
-    const telefone = "5535996710831"; // seu número do WhatsApp
+    const telefone = "5535999999999"; // seu número do WhatsApp
     const link = `https://wa.me/${telefone}?text=${encodeURIComponent(mensagem)}`;
 
     window.open(link, "_blank");
