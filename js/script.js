@@ -17,7 +17,7 @@ btnPedido.addEventListener("click", (event) => {
         return;
     }
 
-    const telefone = "5535996710831";
+    const telefone = "5535999999999";
     const link = `https://wa.me/${telefone}?text=${encodeURIComponent(mensagem)}`;
 
     window.open(link, "_blank");
